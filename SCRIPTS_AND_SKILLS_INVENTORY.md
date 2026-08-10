@@ -3,10 +3,10 @@ tags: [cybersecurity, skills-inventory, reference, index, scripts, tools, agents
 created: 2026-08-10
 updated: 2026-08-10
 aliases: [Skills Inventory, Scripts Index, Cybersecurity Skills, Skills Reference]
-links: [README.md, index.json, CONTRIBUTING.md, validate-skill.py]
+links: []
 ---
 
-# 🔐 Anthropic Cybersecurity Skills - Complete Inventory
+# Anthropic Cybersecurity Skills - Complete Inventory
 
 > **Latest Update:** August 10, 2026 | **Total Skills:** 817 | **Subdomains:** 46 | **Frameworks:** 6
 
@@ -14,21 +14,21 @@ links: [README.md, index.json, CONTRIBUTING.md, validate-skill.py]
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
-1. [[#executive-summary|Executive Summary]]
-2. [[#repository-structure|Repository Structure]]
-3. [[#available-scripts--tools|Available Scripts & Tools]]
-4. [[#skills-inventory|Complete Skills Inventory]]
-5. [[#framework-mappings--coverage|Framework Mappings & Coverage]]
-6. [[#subdomains-reference|Subdomains Reference]]
-7. [[#plugin-configuration|Plugin Configuration]]
-8. [[#quick-reference|Quick Reference]]
-9. [[#related-documents|Related Documents]]
+1. [[#executive-summary]]
+2. [[#repository-structure]]
+3. [[#available-scripts--tools]]
+4. [[#skills-inventory]]
+5. [[#framework-mappings--coverage]]
+6. [[#subdomains-reference]]
+7. [[#plugin-configuration]]
+8. [[#quick-reference]]
+9. [[#related-documents]]
 
 ---
 
-## 🎯 Executive Summary
+##  Executive Summary
 
 ### Repository Overview
 
@@ -40,30 +40,30 @@ links: [README.md, index.json, CONTRIBUTING.md, validate-skill.py]
 
 ### Key Statistics
 
-| Metric | Count |
-|--------|-------|
-| Total Skills | 817 |
-| Security Subdomains | 46 |
-| Framework Mappings | 6 |
-| MITRE ATT&CK Skills | 805 |
-| NIST CSF 2.0 Skills | 804 |
-| MITRE ATLAS Skills | 0 |
-| MITRE D3FEND Skills | 0 |
-| NIST AI RMF Skills | 97 |
-| MITRE F3 Skills | 94 |
+|  Metric | Count |
+| --------|-------|
+|  Total Skills | 817 |
+|  Security Subdomains | 46 |
+|  Framework Mappings | 6 |
+|  MITRE ATT&CK Skills | 805 |
+|  NIST CSF 2.0 Skills | 804 |
+|  MITRE ATLAS Skills | 0 |
+|  MITRE D3FEND Skills | 0 |
+|  NIST AI RMF Skills | 97 |
+|  MITRE F3 Skills | 94 |
 
 ### Supported Frameworks
 
-1. [[#mitre-attacktrade-v191|MITRE ATT&CK v19.1]] — 805 skills mapped
-2. [[#nist-csf-20|NIST CSF 2.0]] — 804 skills mapped
-3. [[#mitre-atlas|MITRE ATLAS]] — 93 skills mapped
-4. [[#mitre-d3fend|MITRE D3FEND]] — 139 skills mapped
-5. [[#nist-ai-rmf|NIST AI RMF]] — 97 skills mapped
-6. [[#mitre-fight-fraud-framework-f3|MITRE Fight Fraud Framework (F3)]] — 94 skills mapped
+1. [[#mitre-attacktrade-v191]] — 805 skills mapped
+2. [[#nist-csf-20]] — 804 skills mapped
+3. [[#mitre-atlas]] — 93 skills mapped
+4. [[#mitre-d3fend]] — 139 skills mapped
+5. [[#nist-ai-rmf]] — 97 skills mapped
+6. [[#mitre-fight-fraud-framework-f3]] — 94 skills mapped
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 Anthropic-Cybersecurity-Skills/
@@ -123,7 +123,7 @@ Anthropic-Cybersecurity-Skills/
 
 ---
 
-## 🛠️ Available Scripts & Tools
+##  Available Scripts & Tools
 
 ### Validation Tools
 
@@ -149,7 +149,7 @@ python tools/validate-skill.py --all
 - ✓ Skill name is kebab-case (1–64 characters)
 - ✓ Description meets minimum 50-character length
 - ✓ Domain is set to "cybersecurity"
-- ✓ Subdomain is from allowed list (see [[#subdomains-reference|Subdomains Reference]])
+- ✓ Subdomain is from allowed list (see [[#subdomains-reference]])
 - ✓ Tags list has ≥2 items
 - ✓ Framework IDs are valid and non-deprecated
 
@@ -231,7 +231,7 @@ Keeps plugin version in sync across configuration files.
 
 ---
 
-## 🎓 Skills Inventory
+##  Skills Inventory
 
 *All 817 skills organized by subdomain.*
 
@@ -967,7 +967,7 @@ Keeps plugin version in sync across configuration files.
 
 ---
 
-## 📊 Framework Mappings & Coverage
+##  Framework Mappings & Coverage
 
 ### MITRE ATT&CK™ v19.1
 
@@ -1044,7 +1044,7 @@ Keeps plugin version in sync across configuration files.
 
 ---
 
-## 🏷️ Subdomains Reference
+##  Subdomains Reference
 
 All 46 subdomains (including aliases) recognized by the validator and used to classify skills:
 
@@ -1299,7 +1299,7 @@ WiFi security, 802.11, Bluetooth, RF analysis
 
 ---
 
-## 🔌 Plugin Configuration
+##  Plugin Configuration
 
 ### Claude Plugin Setup
 
@@ -1331,7 +1331,7 @@ cd Anthropic-Cybersecurity-Skills
 
 ---
 
-## ⚡ Quick Reference
+##  Quick Reference
 
 ### Common Commands
 
@@ -1353,27 +1353,27 @@ cd Anthropic-Cybersecurity-Skills
 
 ### Framework Coverage Statistics
 
-| Framework | Mapped Skills | Technique Count |
-|-----------|--------------|-----------------|
-| MITRE ATT&CK v19.1 | 805 | 290+ techniques |
-| NIST CSF 2.0 | 804 | 106 controls |
-| MITRE ATLAS | 93 | 101 techniques |
-| MITRE D3FEND | 139 | 270+ techniques |
-| NIST AI RMF | 97 | 4 functions |
-| MITRE F3 | 94 | 123 techniques |
+|  Framework | Mapped Skills | Technique Count |
+| -----------|--------------|-----------------|
+|  MITRE ATT&CK v19.1 | 805 | 290+ techniques |
+|  NIST CSF 2.0 | 804 | 106 controls |
+|  MITRE ATLAS | 93 | 101 techniques |
+|  MITRE D3FEND | 139 | 270+ techniques |
+|  NIST AI RMF | 97 | 4 functions |
+|  MITRE F3 | 94 | 123 techniques |
 
 ### File Quick Links
 
-| File | Purpose |
-|------|---------|
-| [[index.json|index.json]] | Master skill index (817 entries) |
-| [[README.md|README.md]] | Main documentation & getting started |
-| [[CONTRIBUTING.md|CONTRIBUTING.md]] | How to add new skills |
-| [[SECURITY.md|SECURITY.md]] | Security & authorized-use guidelines |
-| [[CODE_OF_CONDUCT.md|CODE_OF_CONDUCT.md]] | Community standards |
-| [[ATTACK_COVERAGE.md|ATTACK_COVERAGE.md]] | Detailed MITRE ATT&CK mapping |
-| [[tools/validate-skill.py|tools/validate-skill.py]] | Skill validation tool |
-| [[docs/mitre-f3-mapping.md|docs/mitre-f3-mapping.md]] | MITRE F3 schema & conventions |
+|  File | Purpose |
+| ------|---------|
+|  [[index.json|index.json]] | Master skill index (817 entries) |
+|  [[README.md|README.md]] | Main documentation & getting started |
+|  [[CONTRIBUTING.md|CONTRIBUTING.md]] | How to add new skills |
+|  [[SECURITY.md|SECURITY.md]] | Security & authorized-use guidelines |
+|  [[CODE_OF_CONDUCT.md|CODE_OF_CONDUCT.md]] | Community standards |
+|  [[ATTACK_COVERAGE.md|ATTACK_COVERAGE.md]] | Detailed MITRE ATT&CK mapping |
+|  [[tools/validate-skill.py|tools/validate-skill.py]] | Skill validation tool |
+|  [[docs/mitre-f3-mapping.md|docs/mitre-f3-mapping.md]] | MITRE F3 schema & conventions |
 
 ### Top Tags
 
@@ -1392,7 +1392,7 @@ Most-used skill tags (indicating popular technique areas):
 
 ---
 
-## 📚 Related Documents
+##  Related Documents
 
 ### Core Documentation
 
@@ -1461,7 +1461,7 @@ Agent Process:
 
 ---
 
-## 📊 Project Statistics
+##  Project Statistics
 
 - **Skills:** 817 production-grade cybersecurity procedures
 - **Frameworks Mapped:** 6 (MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, MITRE D3FEND, NIST AI RMF, MITRE F3)
@@ -1474,7 +1474,7 @@ Agent Process:
 
 ---
 
-## 📝 How to Use This Document
+##  How to Use This Document
 
 ### In Obsidian
 
@@ -1501,23 +1501,23 @@ This document is fully optimized for Obsidian:
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 To add a new skill or improve existing ones, see [[CONTRIBUTING.md|Contributing Guide]].
 
 **Skill Quality Checklist:**
 - [ ] Name is lowercase kebab-case (1–64 characters)
 - [ ] Description is clear and ≥50 characters
-- [ ] Includes [[#required-frontmatter-fields|all required frontmatter fields]]
+- [ ] Includes [[#required-frontmatter-fields]]
 - [ ] Instructions are actionable with real commands
 - [ ] Domain is set to `cybersecurity`
-- [ ] Subdomain is from [[#subdomains-reference|allowed list]]
+- [ ] Subdomain is from [[#subdomains-reference]]
 - [ ] Tags include ≥2 relevant items
 - [ ] Framework IDs are valid (run `python tools/validate-skill.py`)
 
 ---
 
-## 📄 License & Attribution
+##  License & Attribution
 
 **License:** Apache 2.0  
 **Repository:** [https://github.com/mukul975/Anthropic-Cybersecurity-Skills](https://github.com/mukul975/Anthropic-Cybersecurity-Skills)
